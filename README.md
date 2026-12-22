@@ -2,11 +2,15 @@
 
 面向青少年的英语练习小游戏。跟着 Momo 在 15 个主题中练习 1,560 个词条、120 组短语和 120 个句子。335 关全部开放，可以从自己喜欢的主题开始，也可以直接复习错词。
 
-**[下载离线版 index.html](https://github.com/wx983/momo-word-match/raw/refs/heads/main/index.html)**（约 31 MiB） · [查看源码](src/) · [构建与测试](#源码与验证)
+**[下载离线版 index.html](https://github.com/wx983/momo-word-match/releases/download/offline-2026-12-22/index.html)**（约 31 MiB） · [备用下载 ZIP](https://github.com/wx983/momo-word-match/releases/download/offline-2026-12-22/momo-word-match-offline.zip)（约 21 MiB）
 
-下载后用近期版本的 Chrome、Edge 或 Safari 打开 `index.html`。如果浏览器显示源代码，请将文件另存为 `index.html` 后再打开。插图、字体和两套语音都在文件中，无需注册、安装运行环境或启动服务器。旧版 Edge 如出现主题或菜单文字描边过粗的情况，建议更新浏览器。
+下载后用近期版本的 Chrome、Edge 或 Safari 打开 `index.html`。如果浏览器阻止下载 HTML 文件，请选用备用 ZIP，解压后打开其中的 `index.html`。
+
+插图、字体和两套语音都在文件中，无需注册、安装运行环境或启动服务器。旧版 Edge 如出现主题或菜单文字描边过粗的情况，建议更新浏览器。
 
 > 进度仅保存在当前浏览器。更换设备、清理浏览器数据或移动离线文件前，可以在「游戏设置」中导出进度。请自行保管导出的 JSON 文件。
+
+[查看源码](src/) · [构建与测试](#源码与验证)
 
 ## 从喜欢的主题出发
 
