@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.mp3 binary
+*.png binary
+*.webp binary
+*.woff binary
+
+# This generated page includes all audio, images and fonts.
+/index.html -text -diff -merge linguist-generated=true

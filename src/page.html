@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#64cffa">
+<meta name="application-name" content="单词消消乐 · 双声版">
+<title>单词消消乐 · Momo 的环球冒险</title>
+<link rel="icon" href="@@icon.png@@">
+<style>@@style@@</style>
+</head>
+<body>
+<div id="scene" aria-hidden="true"></div>
+<main id="game">
+  <header class="header">
+    <h1 aria-label="单词消消乐" class="brand"><svg viewBox="-15 -14 310 94" aria-hidden="true">
+    <defs><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff98d"/><stop offset="1" stop-color="#ffd12f"/></linearGradient></defs>
+    <g id="letters"></g>
+    <path d="M107 4Q78-1 91-13Q105-13 107 4M110 3Q111-17 130-10Q131 2 110 3" stroke-linejoin="round" fill="#a5ed44" stroke="#215878" stroke-width="3"/>
+    <path d="M-6 5 1 11 9 8 7 16 13 23 4 24 0 32-4 24-13 23-7 16Z" stroke-linejoin="round" fill="#ffdd44" stroke="#23567d" stroke-width="3"/>
+    <path d="M272 1q3 11 11 12-9 3-11 11-2-8-11-11 9-3 11-12Z" fill="#fff" stroke="#23567d" stroke-width="2.6"/>
+    </svg></h1>
+    <div class="stats">
+      <button class="coins" data-do="house" aria-label="金币与宠物小屋"><span id="coinlogo"></span><span id="balance">0</span></button>
+      <button id="sound" class="round" data-do="sound" aria-label="开关声音"></button>
+      <button id="prefs" class="round" data-do="settings" aria-label="游戏设置"></button>
+    </div>
+  </header>
+  <div class="level-info">
+    <h2><button class="location" data-do="map" aria-label="切换主题"><span id="level"></span><span id="place"></span><span class="chev"></span></button></h2>
+    <div class="track" role="progressbar" aria-label="本关进度" aria-valuemin="0"><span id="starlogo"></span><div id="fill"></div><span id="score"></span></div>
+  </div>
+  <section id="play" aria-label="消消乐游戏区"></section>
+  <aside id="buddy">
+    <div id="speech" role="status" aria-live="polite"></div>
+    <button id="momo" data-do="pet" aria-label="摸摸 Momo"><img alt="" draggable="false" src="@@momo.webp@@"></button>
+  </aside>
+  <nav id="side" aria-label="冒险菜单"></nav>
+  <footer id="foot"></footer>
+</main>
+<div id="effects" aria-hidden="true"></div>
+<dialog id="modal" aria-labelledby="modalTitle"><div class="modal-body"></div></dialog>
+<div id="notice" role="status" aria-live="polite"></div>
+<script>
+const DATA=@@words@@,WORDS=DATA.words,PARTS=DATA.parts,ART={},AUDIO=@@audio@@,PETLINES=@@petlines@@;
+const SCENES=@@scenes@@,PETS=@@pets@@,BACKS=['field','forest','cafe','school','trip','rainbow','room','fashion','sport','nature','sea','space','mood','time','city'];
+@@scripts@@
+</script>
+<!-- Font notices
+@@licenses@@
+-->
+</body></html>

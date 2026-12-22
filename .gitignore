@@ -1,0 +1,25 @@
+# Original local exports
+/单词消消乐-源码.zip
+/单词消消乐.html
+
+# Builds and test pages
+/dist/
+/test/
+/src/index.html
+/src/verify.html
+__pycache__/
+*.py[cod]
+node_modules/
+
+# Local settings and editor files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Player progress exported by the game
+Momo-学习进度*.json
